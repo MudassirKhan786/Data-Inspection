@@ -1,0 +1,11 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names:
+  0: bikes
+  1: buses
+  2: cars
+  3: trucks
